@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Career Counselor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0"
+  }
+}
+</script>
+  <style>
+      @media print {
+        body {
+          background-color: white;
+        }
+        header, footer {
+          display: none !important;
+        }
+        main {
+          padding-top: 1rem !important;
+          padding-bottom: 1rem !important;
+          height: auto !important;
+          overflow: visible !important;
+        }
+        /* Ensure chat bubbles have a border for clarity on white paper */
+        .chat-bubble {
+            box-shadow: none !important;
+            border: 1px solid #e5e7eb; /* gray-200 */
+        }
+        .user-bubble {
+             background-color: #eef2ff !important; /* indigo-100 */
+             color: #3730a3 !important; /* indigo-800 */
+        }
+        .model-bubble {
+            background-color: #f3f4f6 !important; /* gray-100 */
+            color: #1f2937 !important; /* gray-800 */
+        }
+      }
+      @keyframes fade-in-out {
+        0% {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        10%, 90% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+        100% {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+      }
+      .animate-fade-in-out {
+        animation: fade-in-out 3s ease-in-out forwards;
+      }
+    </style>
+</head>
+  <body class="bg-gray-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
